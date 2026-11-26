@@ -8,7 +8,7 @@ tags: [MongoDB, MQL]
 
 ## Contexto
 
-Práctica de Bases de Datos 2 (Universidad El Bosque) sobre la base `sample_airbnb`, colección `listingsAndReviews`. Es la práctica individual de Erik Bautista, usada aquí como material de referencia con su permiso.
+Práctica de Bases de Datos 2 (Universidad El Bosque) sobre la base `sample_airbnb`, colección `listingsAndReviews`. Práctica desarrollada en pareja.
 
 ## Objetivos
 
@@ -33,4 +33,4 @@ Práctica de Bases de Datos 2 (Universidad El Bosque) sobre la base `sample_airb
 
 ## Script
 
-- [taller_MQL_Practica_BautistaErik.js](https://github.com/Philyppe/Philyppe.github.io/blob/main/scripts/nosql/taller_MQL_Practica_BautistaErik.js)
+- [Script de la práctica (.js)](https://github.com/Philyppe/Philyppe.github.io/blob/main/scripts/nosql/taller_MQL_Practica_BautistaErik.js)

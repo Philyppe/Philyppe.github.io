@@ -8,7 +8,7 @@ tags: [Oracle, PL/SQL]
 
 ## Contexto
 
-Taller de la asignatura Bases de Datos 2 (Universidad El Bosque), entregado el 6 de octubre de 2026 y desarrollado en grupo por **Erik Bautista, Felipe López y Mariana Durán**. Trabaja sobre un esquema de inventario y ventas con productos, categorías, clientes, pedidos, detalle de pedido, existencias por bodega y movimientos de inventario. Vale 50 puntos y se evalúa por corrección técnica, justificación de las decisiones y análisis operacional (concurrencia, volumen y error).
+Taller de la asignatura Bases de Datos 2 (Universidad El Bosque), entregado el 6 de octubre de 2026 y desarrollado en el Grupo 2, de tres integrantes. Trabaja sobre un esquema de inventario y ventas con productos, categorías, clientes, pedidos, detalle de pedido, existencias por bodega y movimientos de inventario. Vale 50 puntos y se evalúa por corrección técnica, justificación de las decisiones y análisis operacional (concurrencia, volumen y error).
 
 ## Objetivos
 

@@ -8,7 +8,7 @@ tags: [MongoDB, MQL, agregación]
 
 ## Contexto
 
-Taller de Bases de Datos 2 (Universidad El Bosque) realizado con **Erik Bautista**, sobre la base `sample_mflix` del conjunto de datos de ejemplo de MongoDB Atlas. La entrega incluye el script, el documento PDF y dos modelos de datos documentales hechos en Hackolade.
+Taller de Bases de Datos 2 (Universidad El Bosque) realizado en pareja, sobre la base `sample_mflix` del conjunto de datos de ejemplo de MongoDB Atlas. La entrega incluye el script, el documento PDF y dos modelos de datos documentales hechos en Hackolade.
 
 ## Objetivos
 
@@ -47,6 +47,6 @@ La carpeta del taller trae también dos modelos hechos en Hackolade: uno de cali
 
 ## Scripts
 
-- [taller_Bautista_Lopez.mongodb.js](https://github.com/Philyppe/Philyppe.github.io/blob/main/scripts/nosql/taller_mflix_Bautista_Lopez/taller_Bautista_Lopez.mongodb.js)
+- [Script del taller (.mongodb.js)](https://github.com/Philyppe/Philyppe.github.io/blob/main/scripts/nosql/taller_mflix_Bautista_Lopez/taller_Bautista_Lopez.mongodb.js)
 - [Documento del taller (PDF)](https://github.com/Philyppe/Philyppe.github.io/blob/main/scripts/nosql/taller_mflix_Bautista_Lopez/Taller_Bautista_Lopez.pdf)
 - [Carpeta completa con los modelos de Hackolade](https://github.com/Philyppe/Philyppe.github.io/tree/main/scripts/nosql/taller_mflix_Bautista_Lopez)

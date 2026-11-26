@@ -23,6 +23,6 @@ Soy estudiante de Ingeniería de Sistemas en la Universidad El Bosque, en Bogot�
 
 ## Este portafolio
 
-Reúne lo desarrollado en la asignatura **Bases de Datos 2**. Cada evidencia explica el contexto del ejercicio, sus objetivos, los resultados y lo aprendido, y enlaza al script completo en el [repositorio de GitHub](https://github.com/Philyppe/Philyppe.github.io/tree/main/scripts). Varios talleres se trabajaron en grupo; en cada página se indica con quién.
+Reúne lo desarrollado en la asignatura **Bases de Datos 2**. Cada evidencia explica el contexto del ejercicio, sus objetivos, los resultados y lo aprendido, y enlaza al script completo en el [repositorio de GitHub](https://github.com/Philyppe/Philyppe.github.io/tree/main/scripts). Varios talleres y el proyecto final se trabajaron en pareja o en grupo.
 
 [Ver evidencias](/evidencias)

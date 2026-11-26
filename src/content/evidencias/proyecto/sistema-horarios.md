@@ -8,7 +8,7 @@ tags: [MySQL, MongoDB, proyecto final]
 
 ## Contexto
 
-Proyecto final de Bases de Datos 2 (Universidad El Bosque), desarrollado con **Erik Bautista**. **SistemaHorario** es un sistema web que genera y administra los horarios académicos de una universidad. Reúne en una base de datos la estructura académica (facultades, carreras, planes de estudio y cursos), la infraestructura (bloques y aulas), las personas (administradores, docentes y estudiantes) y la oferta de cada periodo (grupos, inscripciones y secciones de horario).
+Proyecto final de Bases de Datos 2 (Universidad El Bosque), desarrollado en pareja. **SistemaHorario** es un sistema web que genera y administra los horarios académicos de una universidad. Reúne en una base de datos la estructura académica (facultades, carreras, planes de estudio y cursos), la infraestructura (bloques y aulas), las personas (administradores, docentes y estudiantes) y la oferta de cada periodo (grupos, inscripciones y secciones de horario).
 
 Un algoritmo genético propone el horario sin choques de aula, docente ni grupo. Los procedimientos almacenados controlan las inscripciones con transacciones. MongoDB conserva el historial que el modelo relacional descarta.
 

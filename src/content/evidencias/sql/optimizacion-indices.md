@@ -8,7 +8,7 @@ tags: [Oracle, índices, optimización]
 
 ## Contexto
 
-Laboratorio de nivel avanzado centrado en casos poco comunes de optimización en Oracle. Se asume dominio de `EXPLAIN PLAN` y `DBMS_XPLAN`, y está escrito en SQL puro: `DBMS_STATS` y `DBMS_SQLTUNE` se invocan con `CALL`. Algunas secciones requieren Oracle 12c, 19c o 21c y privilegios de DBA. El material es de referencia del grupo, compartido por Erik Bautista.
+Laboratorio de nivel avanzado centrado en casos poco comunes de optimización en Oracle. Se asume dominio de `EXPLAIN PLAN` y `DBMS_XPLAN`, y está escrito en SQL puro: `DBMS_STATS` y `DBMS_SQLTUNE` se invocan con `CALL`. Algunas secciones requieren Oracle 12c, 19c o 21c y privilegios de DBA. Laboratorio desarrollado en pareja.
 
 ## Objetivos
 

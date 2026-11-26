@@ -8,7 +8,7 @@ tags: [Oracle, SQL tuning, JOIN]
 
 ## Contexto
 
-Laboratorio de *SQL tuning* basado en el capítulo 9.2, "Joins Methods", de la guía de ajuste de SQL de Oracle Database. En él se construyen tres escenarios de datos pensados para que, en cada uno, el optimizador prefiera un método de unión distinto. El material es de referencia del grupo, compartido por Erik Bautista.
+Laboratorio de *SQL tuning* basado en el capítulo 9.2, "Joins Methods", de la guía de ajuste de SQL de Oracle Database. En él se construyen tres escenarios de datos pensados para que, en cada uno, el optimizador prefiera un método de unión distinto. Laboratorio desarrollado en pareja.
 
 ## Objetivos
 
