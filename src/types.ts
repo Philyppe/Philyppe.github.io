@@ -41,7 +41,7 @@ export type SiteConfig = {
     footerNavLinks?: Link[];
     socialLinks?: Link[];
     hero?: Hero;
+    videoUrl?: string;
     subscribe?: Subscribe;
     postsPerPage?: number;
-    projectsPerPage?: number;
 };

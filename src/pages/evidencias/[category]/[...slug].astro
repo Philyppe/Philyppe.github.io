@@ -1,0 +1,128 @@
+---
+// Una sola ruta para todas las categorías de evidencias:
+//   /evidencias/<categoria>/            -> lista de ejercicios de esa categoría
+//   /evidencias/<categoria>/<ejercicio>/ -> página del ejercicio
+import { type CollectionEntry, getCollection, render } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Button from '../../../components/Button.astro';
+import FormattedDate from '../../../components/FormattedDate.astro';
+import PostPreview from '../../../components/PostPreview.astro';
+import { parseEvidenceId } from '../../../utils/evidencias-utils';
+
+export async function getStaticPaths() {
+    const all = await getCollection('evidencias');
+    const categories = all.filter((entry) => entry.data.isCategory);
+
+    return categories.flatMap((category) => {
+        const catSlug = parseEvidenceId(category.id).category;
+
+        const posts = all
+            .filter((entry) => !entry.data.isCategory && parseEvidenceId(entry.id).category === catSlug)
+            .sort(
+                (a, b) =>
+                    (a.data.order ?? 999) - (b.data.order ?? 999) ||
+                    new Date(b.data.publishDate).getTime() - new Date(a.data.publishDate).getTime()
+            );
+
+        const listing = {
+            params: { category: catSlug, slug: undefined },
+            props: { kind: 'list' as const, category, posts }
+        };
+
+        const entries = posts.map((post, index) => ({
+            params: { category: catSlug, slug: parseEvidenceId(post.id).slug },
+            props: {
+                kind: 'post' as const,
+                category,
+                post,
+                prevPost: index > 0 ? posts[index - 1] : null,
+                nextPost: index + 1 < posts.length ? posts[index + 1] : null
+            }
+        }));
+
+        return [listing, ...entries];
+    });
+}
+
+type Entry = CollectionEntry<'evidencias'>;
+type Props =
+    | { kind: 'list'; category: Entry; posts: Entry[] }
+    | { kind: 'post'; category: Entry; post: Entry; prevPost: Entry | null; nextPost: Entry | null };
+
+const props = Astro.props as Props;
+const { href } = Astro.url;
+const categoryHref = `/evidencias/${parseEvidenceId(props.category.id).category}/`;
+
+const Content = props.kind === 'post' ? (await render(props.post)).Content : null;
+const post = props.kind === 'post' ? props.post : null;
+const seo = post?.data.seo;
+---
+
+{
+    props.kind === 'list' ? (
+        <BaseLayout title={props.category.data.title} description={props.category.data.excerpt} showHeader={false}>
+            <a class="mb-8 inline-block text-sm hover:underline" href="/evidencias/">← Todas las evidencias</a>
+            <h1 class="mb-4 font-serif text-2xl leading-tight italic sm:text-4xl">{props.category.data.title}</h1>
+            {props.category.data.excerpt && <p class="mb-12 sm:mb-16">{props.category.data.excerpt}</p>}
+            {props.posts.length === 0 && <p class="italic opacity-70">Aún no hay evidencias en esta categoría.</p>}
+            {props.posts.map((entry) => (
+                <PostPreview post={entry} class="mb-10 sm:mb-12" />
+            ))}
+        </BaseLayout>
+    ) : (
+        <BaseLayout
+            title={seo?.title ?? post!.data.title}
+            description={seo?.description ?? post!.data.excerpt}
+            image={seo?.image}
+            pageType="article"
+            showHeader={false}
+        >
+            <a class="mb-8 inline-block text-sm hover:underline" href={categoryHref}>← {props.category.data.title}</a>
+            <article class="mb-16 sm:mb-24">
+                <header class="mb-8">
+                    <h1 class="font-serif text-3xl leading-tight font-medium sm:text-5xl sm:leading-tight">{post!.data.title}</h1>
+                    <div class="mt-4 text-sm">
+                        <FormattedDate date={post!.data.publishDate} />
+                        {post!.data.updatedDate && (
+                            <>
+                                {' '}
+                                <span>
+                                    (Actualizado el <FormattedDate date={post!.data.updatedDate} />)
+                                </span>
+                            </>
+                        )}
+                    </div>
+                </header>
+                <div class="prose sm:prose-lg max-w-none">{Content && <Content />}</div>
+                <div class="mt-8 flex flex-wrap items-center justify-between gap-6 text-sm sm:mt-12 sm:text-base">
+                    <span />
+                    <Button class="copy-url-button" aria-label="Copiar enlace" data-url={href} data-tooltip-default="Copiar enlace" data-tooltip-success="Copiado">
+                        Compartir
+                    </Button>
+                </div>
+            </article>
+            {(props.prevPost || props.nextPost) && (
+                <div class="my-16 sm:my-24">
+                    <h2 class="mb-12 font-serif text-xl italic sm:mb-16 sm:text-2xl">Más en {props.category.data.title}</h2>
+                    {props.prevPost && <PostPreview post={props.prevPost} class="mb-10 sm:mb-12" headingLevel="h3" />}
+                    {props.nextPost && <PostPreview post={props.nextPost} class="mb-10 sm:mb-12" headingLevel="h3" />}
+                </div>
+            )}
+        </BaseLayout>
+    )
+}
+
+<script>
+    document.addEventListener('astro:page-load', () => {
+        const copyUrlButton = document.querySelector('.copy-url-button') as HTMLButtonElement;
+        copyUrlButton?.addEventListener('click', async () => {
+            const url = copyUrlButton.getAttribute('data-url') || '';
+            const label = copyUrlButton.innerText;
+            await navigator.clipboard.writeText(url);
+            copyUrlButton.innerText = 'Copiado';
+            setTimeout(() => {
+                copyUrlButton.innerText = label;
+            }, 2500);
+        });
+    });
+</script>

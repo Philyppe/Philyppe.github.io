@@ -1,11 +1,8 @@
 ---
-title: Get in touch
+title: Contacto
 seo:
-  title: Contact
-  description: Get in touch through email or social media! Let me know how I can help.
+  title: Contacto
+  description: Datos de contacto de Felipe López.
 ---
 
-Thank you for reaching out! Whether you have a question, a suggestion, or just want to share your thoughts, I'm all ears. Feel free to get in touch through any of the methods below:
-
-_Email:_
-Feel free to drop me an email at [lopezalmanzafelipe@gmail.com](mailto:lopezalmanzafelipe@gmail.com), and I'll do my best to respond as soon as possible.
+Puedes escribirme a [lopezalmanzafelipe@gmail.com](mailto:lopezalmanzafelipe@gmail.com) o revisar mis proyectos en [GitHub](https://github.com/Philyppe).

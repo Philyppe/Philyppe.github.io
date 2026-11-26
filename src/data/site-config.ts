@@ -3,48 +3,40 @@ import hero from '../assets/images/hero.jpg';
 import type { SiteConfig } from '../types';
 
 const siteConfig: SiteConfig = {
-    website: 'https://example.com',
+    website: 'https://philyppe.github.io',
     avatar: {
         src: avatar,
-        alt: 'Ethan Donovan'
+        alt: 'Felipe López'
     },
     title: 'Felipe López',
-    subtitle: 'Here it is my personal blog',
-    description: 'Astro.js and Tailwind CSS theme for blog and portfolio by justgoodui.com',
+    subtitle: 'E-portafolio · Bases de Datos 2',
+    description: 'E-portafolio de Felipe López, estudiante de Ingeniería de Sistemas: SQL avanzado, PL/SQL, NoSQL y proyecto final de Bases de Datos 2.',
     image: {
         src: '/dante-preview.jpg',
-        alt: 'Dante - Astro.js and Tailwind CSS theme'
+        alt: 'E-portafolio de Felipe López'
     },
     headerNavLinks: [
         {
-            text: 'Home',
+            text: 'Inicio',
             href: '/'
         },
         {
-            text: 'Projects',
-            href: '/projects'
-        },
-        {
-            text: 'Evidence',
+            text: 'Evidencias',
             href: '/evidencias'
         },
         {
-            text: 'Github',
+            text: 'GitHub',
             href: 'https://github.com/Philyppe'
         }
     ],
     footerNavLinks: [
         {
-            text: 'About',
+            text: 'Acerca de mí',
             href: '/about'
         },
         {
-            text: 'Contact',
+            text: 'Contacto',
             href: '/contact'
-        },
-        {
-            text: 'Terms',
-            href: '/terms'
         }
     ],
     socialLinks: [
@@ -53,39 +45,41 @@ const siteConfig: SiteConfig = {
             href: 'https://www.instagram.com/pipe__.__/'
         }
     ],
-   hero: {
-    title: 'Hi There & Welcome to My Corner of the Web!',
-    text: `I'm **Felipe López**, a Systems Engineering student passionate about software development in Java.
-My approach focuses on applying good practices and structured methodologies to build efficient and scalable systems.
+    // Video de presentación. Pega aquí el enlace de YouTube o de Google Drive
+    // (por ejemplo 'https://youtu.be/XXXXXXXXXXX'). Si queda vacío, la sección no se muestra.
+    videoUrl: '',
+    hero: {
+        title: 'Hola, bienvenido a mi e-portafolio',
+        text: `Soy **Felipe López**, estudiante de Ingeniería de Sistemas con interés en el desarrollo de software en Java.
+Me enfoco en aplicar buenas prácticas y metodologías estructuradas para construir sistemas eficientes y escalables.
 
-I have experience with Spring Boot, frontend development using PrimeFaces, and working under the MVC architecture.
+Tengo experiencia con Spring Boot, desarrollo frontend con PrimeFaces y arquitectura MVC.
+Actualmente fortalezco mis conocimientos en bases de datos y modelado de datos.
 
-Currently, I am strengthening my knowledge in databases and data modeling.
+Aquí documento lo que he desarrollado en **Bases de Datos 2**: SQL avanzado, PL/SQL, NoSQL y el proyecto final. Cada evidencia explica el contexto, los objetivos, los resultados y lo aprendido, y enlaza al script completo en [GitHub](https://github.com/Philyppe/Philyppe.github.io/tree/main/scripts).
 
-Feel free to explore some of my coding projects on [GitHub](https://github.com/Philyppe).
-[Self introduction](https://drive.google.com/file/d/1Kx6QXfA9Ne8fwohHOVL2BIYVHZYTv3vE/view?usp=drive_link)
+[Presentación personal](https://drive.google.com/file/d/1Kx6QXfA9Ne8fwohHOVL2BIYVHZYTv3vE/view?usp=drive_link)
 `,
-    image: {
-        src: hero,
-        alt: 'A person sitting at a desk in front of a computer'
+        image: {
+            src: hero,
+            alt: 'Persona sentada frente a un computador'
+        },
+        actions: [
+            {
+                text: 'Ver evidencias',
+                href: '/evidencias'
+            }
+        ]
     },
-    actions: [
-        {
-            text: 'Get in Touch',
-            href: '/contact'
-        }
-    ]
-},
     subscribe: {
         enabled: false,
-        title: 'Subscribe to Dante Newsletter',
-        text: 'One update per week. All the latest posts directly in your inbox.',
+        title: '',
+        text: '',
         form: {
             action: '#'
         }
     },
-    postsPerPage: 8,
-    projectsPerPage: 8
+    postsPerPage: 8
 };
 
 export default siteConfig;

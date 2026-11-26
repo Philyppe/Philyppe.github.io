@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+import PostPreview from '../../components/PostPreview.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const categories = (await getCollection('evidencias'))
+    .filter((entry) => entry.data.isCategory)
+    .sort((a, b) => (a.data.order ?? 999) - (b.data.order ?? 999));
+---
+
+<BaseLayout title="Evidencias" description="Ejercicios, talleres y proyectos desarrollados durante el semestre en Bases de Datos 2" showHeader={false}>
+    <h1 class="mb-4 font-serif text-2xl leading-tight italic sm:text-4xl">Evidencias</h1>
+    <p class="mb-12 sm:mb-16">
+        Cada categoría reúne los ejercicios del semestre con su contexto, objetivos, resultados y aprendizajes. Los scripts completos están en el
+        <a class="underline" href="https://github.com/Philyppe/Philyppe.github.io/tree/main/scripts" target="_blank" rel="noopener">repositorio de GitHub</a>.
+    </p>
+    {categories.map((category) => <PostPreview post={category} class="mb-10 sm:mb-12" />)}
+</BaseLayout>

@@ -1,0 +1,809 @@
+{
+  "modelName": "CalidadAire_Bogota",
+  "collections": [
+    {
+      "collectionName": "alertas",
+      "type": "object",
+      "properties": [
+        {
+          "name": "_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "error": {},
+          "GUID": "4df1e2d1-b828-460f-8b3d-56888cede984"
+        },
+        {
+          "name": "sensor_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "84efd093-b134-483f-9a37-7a4cad18c190",
+          "error": {},
+          "foreignCollection": "90f0b054-3524-4bcd-82cb-bde196bb1e68",
+          "foreignField": [
+            "90f0b054-3524-4bcd-82cb-bde196bb1e68",
+            "44de3b1a-52c7-4117-9bd7-59714b6e48fa"
+          ],
+          "relationshipType": "Foreign Key",
+          "parentRelationship": "d0c93efe-516e-4fac-95ed-ce2cf658605b"
+        },
+        {
+          "name": "localidad",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "3dc9302e-3446-4240-a77a-70757d321fb3",
+          "error": {}
+        },
+        {
+          "name": "ts",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "5eedccdb-4d43-4677-b728-65143c06abf0",
+          "error": {}
+        },
+        {
+          "name": "valor",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "GUID": "fe96fc76-f748-4883-a521-49a60100a474",
+          "error": {}
+        },
+        {
+          "name": "umbral",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "GUID": "a66e1349-6d2d-4191-957f-ee89e82d5841",
+          "error": {}
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "properties": [],
+        "GUID": "05444e0d-ffc4-4bdf-bd8e-b75caa3b8991"
+      },
+      "isActivated": true,
+      "additionalProperties": false,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "4afd3c3f-6859-4097-8aca-34811fba1525",
+      "bucketId": "0278692f-9978-4f7e-85d8-b1a623cc70b5",
+      "hackoladeMeta": {},
+      "description": "Una alerta por cada lectura con PM2.5 mayor a 37 ug/m3",
+      "indexes": [
+        {
+          "GUID": "2539cc92-e0db-4236-b4d7-04363e9739a4",
+          "name": "idx_ts_sensor",
+          "isActivated": true,
+          "key": [
+            {
+              "keyId": "5eedccdb-4d43-4677-b728-65143c06abf0",
+              "type": "descending"
+            },
+            {
+              "keyId": "84efd093-b134-483f-9a37-7a4cad18c190",
+              "type": "ascending"
+            }
+          ],
+          "unique": false,
+          "dropDups": false,
+          "sparse": false,
+          "expireAfterSeconds": "",
+          "background": false,
+          "weights": "",
+          "min": -180,
+          "max": 180,
+          "bits": 26,
+          "language_override": "language",
+          "storageEngineName": "WiredTiger",
+          "collation": {}
+        }
+      ],
+      "error": {}
+    },
+    {
+      "collectionName": "sensores",
+      "type": "object",
+      "properties": [
+        {
+          "name": "_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "44de3b1a-52c7-4117-9bd7-59714b6e48fa",
+          "error": {},
+          "childRelationships": [
+            "6e21226f-6a28-4699-a941-8e584aba6a77",
+            "d0c93efe-516e-4fac-95ed-ce2cf658605b"
+          ]
+        },
+        {
+          "name": "localidad",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "cff67bc1-8390-4bbd-a8b6-db6a1a633b64",
+          "error": {}
+        },
+        {
+          "name": "modelo",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "5463ceef-6123-477b-9507-37c45ebd4a76",
+          "error": {}
+        },
+        {
+          "name": "estado",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "f72b78f6-9978-4aa8-b7ee-b3b41cd3053f",
+          "error": {}
+        },
+        {
+          "name": "schema_version",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "error": {},
+          "GUID": "8a1c5651-f7eb-4788-9f3b-e3eaff8a65f2"
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "properties": [],
+        "GUID": "28d9882b-b678-453a-9ad5-181db6fa28c5"
+      },
+      "isActivated": true,
+      "additionalProperties": false,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "90f0b054-3524-4bcd-82cb-bde196bb1e68",
+      "bucketId": "0278692f-9978-4f7e-85d8-b1a623cc70b5",
+      "hackoladeMeta": {},
+      "description": "Catalogo de sensores. Es referenciado por sensor_id desde lecturas_bucket y alertas",
+      "indexes": [
+        {
+          "GUID": "d767bac6-5dd8-4efd-9e31-361f4932404d",
+          "name": "idx_localidad",
+          "isActivated": true,
+          "key": [
+            {
+              "keyId": "cff67bc1-8390-4bbd-a8b6-db6a1a633b64",
+              "type": "ascending"
+            }
+          ],
+          "unique": false,
+          "dropDups": false,
+          "sparse": false,
+          "expireAfterSeconds": "",
+          "background": false,
+          "weights": "",
+          "min": -180,
+          "max": 180,
+          "bits": 26,
+          "language_override": "language",
+          "storageEngineName": "WiredTiger",
+          "collation": {}
+        }
+      ],
+      "error": {}
+    },
+    {
+      "collectionName": "lecturas_bucket",
+      "type": "object",
+      "properties": [
+        {
+          "name": "_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "error": {},
+          "GUID": "f29117d7-03c2-49d6-af82-40aa0cf24745"
+        },
+        {
+          "name": "sensor_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "3d56b037-d14c-41e3-b847-f854611cb0ff",
+          "error": {},
+          "foreignCollection": "90f0b054-3524-4bcd-82cb-bde196bb1e68",
+          "foreignField": [
+            "90f0b054-3524-4bcd-82cb-bde196bb1e68",
+            "44de3b1a-52c7-4117-9bd7-59714b6e48fa"
+          ],
+          "relationshipType": "Foreign Key",
+          "parentRelationship": "6e21226f-6a28-4699-a941-8e584aba6a77"
+        },
+        {
+          "name": "localidad",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "5ee36550-c1c6-47a1-bdcf-b39f0af66220",
+          "description": "Patron Extended Reference: copia de la localidad del sensor para evitar el lookup con sensores",
+          "error": {}
+        },
+        {
+          "name": "inicio",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "34118c43-4c53-4f0d-b25d-3715dd6152c3",
+          "error": {}
+        },
+        {
+          "name": "fin",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "acc4717d-cd7b-4034-88da-be1e5cb145c6",
+          "error": {}
+        },
+        {
+          "name": "schema_version",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "GUID": "629eda7f-9bd4-41e5-852c-2f99faeed9f8",
+          "description": "Schema Versioning: 1 es sin co2 y 2 es con co2. No se migra el historicoo",
+          "error": {}
+        },
+        {
+          "name": "n_lecturas",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "GUID": "e3ac62c2-7cc9-4ae3-8adb-9231079ee237",
+          "error": {}
+        },
+        {
+          "name": "n_alertas",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "GUID": "52750a42-76ff-4ddc-a54b-fa1a8f9e2796",
+          "error": {}
+        },
+        {
+          "name": "tiene_alerta",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "boolean",
+          "GUID": "3b7731b0-bf95-403b-aba9-5af957e0e5c6",
+          "error": {}
+        },
+        {
+          "name": "mediciones",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "name": "ts",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "date",
+                  "primaryKey": false,
+                  "error": {},
+                  "GUID": "06ce5b86-d9b5-481f-861b-c6e70078b6dd"
+                },
+                {
+                  "name": "pm25",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "9d48c56f-8897-4995-ac94-d8ca4ba5e2bf",
+                  "error": {}
+                },
+                {
+                  "name": "pm10",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "03b07db2-d89d-478d-b496-a59301879841",
+                  "error": {}
+                },
+                {
+                  "name": "temp",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "b251b8f5-7f88-460a-8042-52f0c55cc03f",
+                  "error": {}
+                },
+                {
+                  "name": "hum",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "064b4ea2-735b-457e-8e8e-b80d8e037147",
+                  "error": {}
+                },
+                {
+                  "name": "co2",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "b063b152-b9b8-439e-aeeb-b0b69d6c2e99",
+                  "description": "Opcional: solo existe en documentos de la version 2",
+                  "error": {}
+                }
+              ],
+              "additionalProperties": false,
+              "error": {},
+              "GUID": "d0747a30-6aff-44ca-84ae-63d399ce0d17",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "GUID": "87a05351-f1b9-4fc5-b84d-3c7beefb0c19",
+          "error": {}
+        },
+        {
+          "name": "resumen",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "name": "pm25",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "name": "suma",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "41e00f2a-c5a2-4b57-a6a3-599ddeb5c0fa",
+                  "error": {}
+                },
+                {
+                  "name": "promedio",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "22ffd10f-c427-4235-b324-8e795041f3de",
+                  "error": {}
+                },
+                {
+                  "name": "max",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "885ba67d-1863-4517-9e50-8f6b90d23f91",
+                  "error": {}
+                },
+                {
+                  "name": "min",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "179a2dca-1416-4e62-a563-c48cb8a771d1",
+                  "error": {}
+                }
+              ],
+              "additionalProperties": false,
+              "error": {},
+              "GUID": "2e2bf28e-7cfc-473d-a9ec-bce1c83f49a4"
+            }
+          ],
+          "additionalProperties": false,
+          "GUID": "081f7be9-df3c-4dcf-9488-3c3b28cdfc6d",
+          "description": "Patron Computed: suma, promedio, maximo y minimo precalculados para no recorrer las 60 lecturas en cada consulta",
+          "error": {}
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "properties": [],
+        "GUID": "8ce6a4b6-5454-444f-9437-fd96b624348f"
+      },
+      "isActivated": true,
+      "additionalProperties": false,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "45109dec-a132-4bc5-966c-4b7ab125ffa4",
+      "bucketId": "0278692f-9978-4f7e-85d8-b1a623cc70b5",
+      "hackoladeMeta": {},
+      "description": "Patron Bucket: un documento por sensor por hora, con maximo 60 lecturas de una por minuto. \n\nSchema Versioning: la version 1 no tiene co2 y la version 2 si lo tiene",
+      "indexes": [
+        {
+          "GUID": "364a6c97-e367-4399-aa56-c757fafbc845",
+          "name": "idx_sensor_inicio",
+          "isActivated": true,
+          "key": [
+            {
+              "keyId": "3d56b037-d14c-41e3-b847-f854611cb0ff",
+              "type": "ascending"
+            },
+            {
+              "keyId": "34118c43-4c53-4f0d-b25d-3715dd6152c3",
+              "type": "ascending"
+            }
+          ],
+          "unique": true,
+          "dropDups": false,
+          "sparse": false,
+          "expireAfterSeconds": "",
+          "background": false,
+          "weights": "",
+          "min": -180,
+          "max": 180,
+          "bits": 26,
+          "language_override": "language",
+          "storageEngineName": "WiredTiger",
+          "collation": {}
+        },
+        {
+          "GUID": "52d655d3-fd3d-465f-afb8-c0ac57dea34e",
+          "name": "idx_localidad_inicio",
+          "isActivated": true,
+          "key": [
+            {
+              "keyId": "5ee36550-c1c6-47a1-bdcf-b39f0af66220",
+              "type": "ascending"
+            },
+            {
+              "keyId": "34118c43-4c53-4f0d-b25d-3715dd6152c3",
+              "type": "ascending"
+            }
+          ],
+          "unique": false,
+          "dropDups": false,
+          "sparse": false,
+          "expireAfterSeconds": "",
+          "background": false,
+          "weights": "",
+          "min": -180,
+          "max": 180,
+          "bits": 26,
+          "language_override": "language",
+          "storageEngineName": "WiredTiger",
+          "collation": {}
+        },
+        {
+          "GUID": "99246917-b176-4c0c-95b7-48208b7b0b34",
+          "name": "idx_alertas_parcial",
+          "isActivated": true,
+          "key": [
+            {
+              "keyId": "34118c43-4c53-4f0d-b25d-3715dd6152c3",
+              "type": "ascending"
+            }
+          ],
+          "unique": false,
+          "dropDups": false,
+          "sparse": false,
+          "expireAfterSeconds": "",
+          "background": false,
+          "weights": "",
+          "min": -180,
+          "max": 180,
+          "bits": 26,
+          "language_override": "language",
+          "storageEngineName": "WiredTiger",
+          "collation": {},
+          "partialFilterExpression": "{ \"tiene_alerta\": true }"
+        }
+      ],
+      "error": {}
+    }
+  ],
+  "buckets": [
+    {
+      "name": "calidad_aire",
+      "type": "bucket",
+      "collectionIds": [
+        "4afd3c3f-6859-4097-8aca-34811fba1525",
+        "90f0b054-3524-4bcd-82cb-bde196bb1e68",
+        "45109dec-a132-4bc5-966c-4b7ab125ffa4"
+      ],
+      "backgroundColor": {
+        "r": 129,
+        "g": 212,
+        "b": 250,
+        "a": 1
+      },
+      "show": true,
+      "isActivated": true,
+      "GUID": "0278692f-9978-4f7e-85d8-b1a623cc70b5",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      }
+    }
+  ],
+  "views": [],
+  "relationships": [
+    {
+      "name": "fk_sensores._id_to_lecturas_bucket.sensor_id",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "90f0b054-3524-4bcd-82cb-bde196bb1e68",
+          "44de3b1a-52c7-4117-9bd7-59714b6e48fa"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "45109dec-a132-4bc5-966c-4b7ab125ffa4",
+          "3d56b037-d14c-41e3-b847-f854611cb0ff"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "1..n",
+      "GUID": "6e21226f-6a28-4699-a941-8e584aba6a77",
+      "parentCollection": "90f0b054-3524-4bcd-82cb-bde196bb1e68",
+      "childCollection": "45109dec-a132-4bc5-966c-4b7ab125ffa4",
+      "hackoladeStyles": {
+        "GUID": "f64ff071-7df7-4491-9f34-a5a15413ad4c",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1120.8000183105469,
+            "y": 1307.6000366210938
+          },
+          {
+            "x": 1243.4000091552734,
+            "y": 1307.6000366210938
+          },
+          {
+            "x": 1243.4000091552734,
+            "y": 1128
+          },
+          {
+            "x": 1366,
+            "y": 1128
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "fk_sensores._id_to_alertas.sensor_id",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "90f0b054-3524-4bcd-82cb-bde196bb1e68",
+          "44de3b1a-52c7-4117-9bd7-59714b6e48fa"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "4afd3c3f-6859-4097-8aca-34811fba1525",
+          "84efd093-b134-483f-9a37-7a4cad18c190"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "1..n",
+      "GUID": "d0c93efe-516e-4fac-95ed-ce2cf658605b",
+      "parentCollection": "90f0b054-3524-4bcd-82cb-bde196bb1e68",
+      "childCollection": "4afd3c3f-6859-4097-8aca-34811fba1525",
+      "hackoladeStyles": {
+        "GUID": "3ce67fd9-d010-4f48-a8d2-791f7cc297e3",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1359,
+            "y": 1397.5999755859375
+          },
+          {
+            "x": 1359,
+            "y": 1293.2999877929688
+          },
+          {
+            "x": 1491,
+            "y": 1293.2999877929688
+          },
+          {
+            "x": 1491,
+            "y": 1189
+          }
+        ],
+        "sides": [
+          "top",
+          "bottom"
+        ]
+      }
+    }
+  ],
+  "users": [],
+  "diagramViews": [],
+  "idToNameHashTable": {
+    "0278692f-9978-4f7e-85d8-b1a623cc70b5": "calidad_aire",
+    "4afd3c3f-6859-4097-8aca-34811fba1525": "alertas",
+    "4df1e2d1-b828-460f-8b3d-56888cede984": "_id",
+    "84efd093-b134-483f-9a37-7a4cad18c190": "sensor_id",
+    "3dc9302e-3446-4240-a77a-70757d321fb3": "localidad",
+    "90f0b054-3524-4bcd-82cb-bde196bb1e68": "sensores",
+    "44de3b1a-52c7-4117-9bd7-59714b6e48fa": "_id",
+    "cff67bc1-8390-4bbd-a8b6-db6a1a633b64": "localidad",
+    "5463ceef-6123-477b-9507-37c45ebd4a76": "modelo",
+    "45109dec-a132-4bc5-966c-4b7ab125ffa4": "lecturas_bucket",
+    "f29117d7-03c2-49d6-af82-40aa0cf24745": "_id",
+    "3d56b037-d14c-41e3-b847-f854611cb0ff": "sensor_id",
+    "5ee36550-c1c6-47a1-bdcf-b39f0af66220": "localidad",
+    "f72b78f6-9978-4aa8-b7ee-b3b41cd3053f": "estado",
+    "8a1c5651-f7eb-4788-9f3b-e3eaff8a65f2": "schema_version",
+    "5eedccdb-4d43-4677-b728-65143c06abf0": "ts",
+    "fe96fc76-f748-4883-a521-49a60100a474": "valor",
+    "a66e1349-6d2d-4191-957f-ee89e82d5841": "umbral",
+    "34118c43-4c53-4f0d-b25d-3715dd6152c3": "inicio",
+    "acc4717d-cd7b-4034-88da-be1e5cb145c6": "fin",
+    "629eda7f-9bd4-41e5-852c-2f99faeed9f8": "schema_version",
+    "e3ac62c2-7cc9-4ae3-8adb-9231079ee237": "n_lecturas",
+    "52750a42-76ff-4ddc-a54b-fa1a8f9e2796": "n_alertas",
+    "3b7731b0-bf95-403b-aba9-5af957e0e5c6": "tiene_alerta",
+    "87a05351-f1b9-4fc5-b84d-3c7beefb0c19": "mediciones",
+    "06ce5b86-d9b5-481f-861b-c6e70078b6dd": "ts",
+    "9d48c56f-8897-4995-ac94-d8ca4ba5e2bf": "pm25",
+    "03b07db2-d89d-478d-b496-a59301879841": "pm10",
+    "b251b8f5-7f88-460a-8042-52f0c55cc03f": "temp",
+    "064b4ea2-735b-457e-8e8e-b80d8e037147": "hum",
+    "b063b152-b9b8-439e-aeeb-b0b69d6c2e99": "co2",
+    "081f7be9-df3c-4dcf-9488-3c3b28cdfc6d": "resumen",
+    "2e2bf28e-7cfc-473d-a9ec-bce1c83f49a4": "pm25",
+    "41e00f2a-c5a2-4b57-a6a3-599ddeb5c0fa": "suma",
+    "22ffd10f-c427-4235-b324-8e795041f3de": "promedio",
+    "885ba67d-1863-4517-9e50-8f6b90d23f91": "max",
+    "179a2dca-1416-4e62-a563-c48cb8a771d1": "min",
+    "6e21226f-6a28-4699-a941-8e584aba6a77": "fk_sensores._id_to_lecturas_bucket.sensor_id",
+    "d0c93efe-516e-4fac-95ed-ce2cf658605b": "fk_sensores._id_to_alertas.sensor_id"
+  },
+  "definitions": {
+    "type": "definitions",
+    "properties": [],
+    "GUID": "70e2be57-369a-4e5b-bcef-824300547f3c"
+  },
+  "polyglotDefinitions": {
+    "type": "polyglotDefinitions",
+    "properties": [],
+    "GUID": "23af6cd1-afab-4e28-ae9c-a8ba09105b2a"
+  },
+  "externalDefinitions": {
+    "type": "externalDefinitions",
+    "properties": [],
+    "GUID": "beb80de2-7ff8-4f12-908b-d29fc42631e3"
+  },
+  "sources": [],
+  "decorativeSymbols": [],
+  "businessGlossaries": [],
+  "businessGlossaryTerms": [],
+  "dbVersion": "v8.x",
+  "dbVendor": "MongoDB",
+  "appTarget": "MONGODB",
+  "creationTS": "2026-11-11T02:21:24.968Z",
+  "GUID": "79551603-c455-4c4f-a0a7-c9f7ca028466",
+  "isLineageEnabled": false,
+  "hackoladeMeta": {
+    "validationErrors": {
+      "code": false,
+      "modelName": false
+    }
+  },
+  "author": "Felipe lopez y Erik bautista",
+  "lastModifTS": "2026-11-11T03:16:51.561Z",
+  "persistenceSchemaVersion": "8",
+  "isCreatedByPlugin": true,
+  "pluginInformation": {
+    "pluginEngineVersion": "1.0.0"
+  },
+  "applicationInformation": {
+    "version": "8.13.8"
+  },
+  "settings": {
+    "centralPane": {
+      "dbLevel": {
+        "erd": [
+          {
+            "GUID": "4afd3c3f-6859-4097-8aca-34811fba1525",
+            "x": 1252,
+            "y": 1397.5999755859375,
+            "width": 214,
+            "height": 140,
+            "color": {}
+          },
+          {
+            "GUID": "90f0b054-3524-4bcd-82cb-bde196bb1e68",
+            "x": 1366,
+            "y": 1067,
+            "width": 250,
+            "height": 122,
+            "color": {}
+          },
+          {
+            "GUID": "45109dec-a132-4bc5-966c-4b7ab125ffa4",
+            "x": 811.8000183105469,
+            "y": 1084.6000366210938,
+            "width": 309,
+            "height": 446,
+            "color": {}
+          }
+        ],
+        "erdDefinitions": {
+          "erd": [],
+          "rootPath": [],
+          "entities": [],
+          "decorativeSymbols": []
+        },
+        "buckets": [
+          {
+            "x": 747.8000183105469,
+            "y": 1003,
+            "GUID": "0278692f-9978-4f7e-85d8-b1a623cc70b5"
+          }
+        ],
+        "collapsedNodes": [],
+        "activeRelationship": "",
+        "activeRelationshipFields": {
+          "childField": [],
+          "parentField": []
+        },
+        "selectedCollections": [],
+        "displayColorPicker": false,
+        "graphView": {
+          "erd": [],
+          "buckets": [],
+          "decorativeSymbols": [],
+          "forceLayout": true,
+          "defaultLinkLength": 300
+        },
+        "diagramViews": [],
+        "decorativeSymbols": [],
+        "nestedCollectionsLayout": "horizontal",
+        "options": [],
+        "relationshipUpdateDisabled": false
+      },
+      "collectionLevel": {},
+      "changed": false
+    },
+    "dtDiagram": {
+      "collapsedNodes": [],
+      "shouldDistributeCollections": false
+    }
+  }
+}

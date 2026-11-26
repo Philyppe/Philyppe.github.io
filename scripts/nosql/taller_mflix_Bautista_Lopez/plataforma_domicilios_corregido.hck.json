@@ -1,0 +1,1952 @@
+{
+  "modelName": "plataforma_domicilios",
+  "collections": [
+    {
+      "collectionName": "clientes",
+      "type": "object",
+      "properties": [
+        {
+          "name": "_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "primaryKey": true,
+          "code": "",
+          "required": true,
+          "GUID": "cc76080b-d69c-412f-b940-f6d5e8d86344",
+          "error": {},
+          "childRelationships": [
+            "2446b9ae-26c4-4336-85c7-0f64d6a1bc81",
+            "073db11e-d337-4418-b0b7-f5f63059cc5d"
+          ]
+        },
+        {
+          "code": "",
+          "name": "nombre",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "99c78210-c25f-41b2-9eab-59fa5c900256",
+          "required": true,
+          "sample": "Laura",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "name": "apellido",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "f98f6b0c-d766-4fe8-9f3a-4a67ac617e01",
+          "required": true,
+          "error": {}
+        },
+        {
+          "code": "",
+          "name": "correo",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "e405e5d5-74aa-4c32-8c7a-9d6a898ad483",
+          "required": true,
+          "sample": "laura.martinez@example.com",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "telefono",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "8669c954-8e56-4654-899c-e25027d09280",
+          "required": true,
+          "sample": "3001234567",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "fechaRegistro",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "30c59ca3-12d5-4d23-b656-057a5306cb66",
+          "required": true,
+          "sample": "ISODate(\"2025-03-14T10:22:00-05:00\")",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "name": "direcciones",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "name": "alias",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "b1396955-fea0-4c44-ad68-7bd655972f2a",
+                  "error": {},
+                  "required": true
+                },
+                {
+                  "name": "barrio",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "8cc92096-14cf-4977-be0d-bcbba5df669b",
+                  "error": {}
+                },
+                {
+                  "name": "direccion",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "b27ffc94-d407-4958-92a1-e6eeb1f5fb03",
+                  "required": true,
+                  "error": {}
+                },
+                {
+                  "name": "ciudad",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "3c138702-d712-4aa3-9adc-031161078ce9",
+                  "required": true,
+                  "error": {}
+                },
+                {
+                  "name": "principal",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "boolean",
+                  "error": {},
+                  "GUID": "c64e7504-9b7e-43f9-9a16-7e30b112bca5"
+                }
+              ],
+              "additionalProperties": false,
+              "error": {},
+              "GUID": "dae11d28-dade-4c4e-8705-c1bf3fc10481",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "error": {},
+          "GUID": "9ff804bd-a36a-4d99-88d1-e6ab027c38a3"
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "d18e2f94-058a-4e02-bd0f-6180335d125c",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "748375f3-175f-472c-a77a-034160c28ac7",
+      "bucketId": "27474f67-d2cb-4d96-befb-4b8ad9c2946e",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "indexes": [],
+      "error": {}
+    },
+    {
+      "collectionName": "pedidos",
+      "type": "object",
+      "properties": [
+        {
+          "name": "_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "primaryKey": true,
+          "code": "",
+          "required": true,
+          "GUID": "8d766e3e-b5c3-48cc-b3d2-d1514d46bbef",
+          "childRelationships": [
+            "6176c1dc-baa6-4215-a5e2-634754bcf127"
+          ],
+          "error": {}
+        },
+        {
+          "code": "",
+          "name": "fecha",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "e2f7d948-c561-4325-bce9-f92863637f9d",
+          "required": true,
+          "sample": "ISODate(\"2026-11-05T19:42:10-05:00\")",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "estado",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "b8913ef1-2e42-4276-a90c-78726b7ae0c1",
+          "required": true,
+          "sample": "entregado",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "name": "clienteId",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "error": {},
+          "primaryKey": false,
+          "code": "",
+          "required": true,
+          "GUID": "7c519d7c-bbc3-4abf-8f1a-f86eef2aa003",
+          "foreignCollection": "748375f3-175f-472c-a77a-034160c28ac7",
+          "relationshipType": "Foreign Key",
+          "foreignField": [
+            "748375f3-175f-472c-a77a-034160c28ac7",
+            "cc76080b-d69c-412f-b940-f6d5e8d86344"
+          ],
+          "parentRelationship": "2446b9ae-26c4-4336-85c7-0f64d6a1bc81"
+        },
+        {
+          "name": "restauranteId",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "error": {},
+          "primaryKey": false,
+          "code": "",
+          "required": true,
+          "GUID": "be040efe-2d7c-4242-87de-71d5fbed753a",
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+          "foreignField": [
+            "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+            "c6786480-1a0f-4b25-a934-fbfeab052944"
+          ],
+          "parentRelationship": "46935fae-6797-45d3-be6a-ec5bdd6410ec"
+        },
+        {
+          "name": "restauranteNombre",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "43598f69-92eb-406e-b538-fc6107b5cbdd",
+          "error": {},
+          "required": true
+        },
+        {
+          "name": "repartidorId",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "primaryKey": false,
+          "code": "",
+          "required": true,
+          "GUID": "a36cff48-edc5-406d-aa5a-d8dbbd578b46",
+          "error": {},
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "a3403648-ae1a-4138-970a-6450b87b2421",
+          "foreignField": [
+            "a3403648-ae1a-4138-970a-6450b87b2421",
+            "c8c2e218-8b5a-4411-8728-2915f33604c9"
+          ],
+          "parentRelationship": "fd60e43e-af6e-4fcf-bc8c-8d5919ccab31"
+        },
+        {
+          "name": "direccionEntrega",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "name": "barrio",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "36cbbcf9-6e7c-4a66-af64-b6e6595e489a",
+              "error": {}
+            },
+            {
+              "name": "direccion",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "e6840e4e-deb1-42e9-8169-67b46d68e569",
+              "required": true,
+              "error": {}
+            },
+            {
+              "name": "ciudad",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "6fc6ef4b-1091-42d6-b22e-6f0188210f06",
+              "error": {}
+            }
+          ],
+          "additionalProperties": false,
+          "error": {},
+          "primaryKey": false,
+          "code": "",
+          "required": true,
+          "GUID": "6030ecee-0875-4e4d-9747-2c95d9ddbcd3"
+        },
+        {
+          "name": "items",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "name": "platoId",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "objectId",
+                  "GUID": "6d2d0197-6028-4f7c-8c86-d428427082ef",
+                  "required": true,
+                  "error": {},
+                  "relationshipType": "Foreign Key",
+                  "foreignCollection": "271be86f-fe9b-4f74-bbbd-38c347cefbe3",
+                  "foreignField": [
+                    "271be86f-fe9b-4f74-bbbd-38c347cefbe3",
+                    "4624cb34-7aa5-4a94-8861-7f607e9a9a8d",
+                    "cecdd28a-bf13-48a4-a3ba-84dba1d9dad1",
+                    "e6524b9a-d8cf-4aaf-b617-a6e989ef273e"
+                  ],
+                  "parentRelationship": "f844604f-f87c-4847-ab1c-cf4553157bc3"
+                },
+                {
+                  "name": "nombre",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "57b418f4-f9ff-403c-a8b5-d191e3e57657",
+                  "required": true,
+                  "error": {}
+                },
+                {
+                  "name": "precio",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "required": true,
+                  "GUID": "f7b02379-d8e4-488e-b183-1df0f91ce9de",
+                  "mode": "integer32",
+                  "error": {}
+                },
+                {
+                  "name": "cantidad",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "7af67e23-8799-459b-bf0e-8b48e915408d",
+                  "mode": "integer32",
+                  "required": true,
+                  "error": {}
+                },
+                {
+                  "name": "subtotal",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "8a44a9d4-eba8-42fe-99bb-40878c7e9983",
+                  "mode": "integer32",
+                  "required": true,
+                  "error": {}
+                }
+              ],
+              "additionalProperties": false,
+              "error": {},
+              "GUID": "4d380a2e-8ad7-4791-8c06-1c0aa606fcd2",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "error": {},
+          "primaryKey": false,
+          "code": "",
+          "required": true,
+          "GUID": "d5f7342a-709d-4d6c-bb27-41dc923390c6"
+        },
+        {
+          "name": "costoDomicilio",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "GUID": "e05d0b4c-92d9-4fbe-b7c7-660a39ea2142",
+          "mode": "integer32",
+          "required": true,
+          "error": {}
+        },
+        {
+          "code": "",
+          "name": "total",
+          "isActivated": true,
+          "type": "numeric",
+          "primaryKey": false,
+          "GUID": "1eae231e-6220-455c-9558-fd1bb92860b8",
+          "required": true,
+          "mode": "integer32",
+          "sample": 85000,
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "metodoPago",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "9d73946e-1808-483b-9599-a6108b49c0da",
+          "required": true,
+          "sample": "tarjeta",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "ee7f1f5c-6df2-4d4d-b0c6-ce96185406b3",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "01bbb893-6d38-467e-939c-c562bb5cbd74",
+      "bucketId": "27474f67-d2cb-4d96-befb-4b8ad9c2946e",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "indexes": [
+        {
+          "GUID": "f145152c-c540-45bd-bd80-bc1a5282ba14",
+          "name": "idx_cliente_fecha",
+          "isActivated": true,
+          "key": [
+            {
+              "keyId": "7c519d7c-bbc3-4abf-8f1a-f86eef2aa003",
+              "type": "ascending"
+            },
+            {
+              "keyId": "e2f7d948-c561-4325-bce9-f92863637f9d",
+              "type": "descending"
+            }
+          ],
+          "unique": false,
+          "dropDups": false,
+          "sparse": false,
+          "expireAfterSeconds": "",
+          "background": false,
+          "weights": "",
+          "min": -180,
+          "max": 180,
+          "bits": 26,
+          "language_override": "language",
+          "storageEngineName": "WiredTiger",
+          "collation": {}
+        }
+      ],
+      "error": {}
+    },
+    {
+      "collectionName": "menus",
+      "type": "object",
+      "properties": [
+        {
+          "name": "_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "primaryKey": true,
+          "code": "",
+          "required": true,
+          "GUID": "cabc0a25-0428-44b1-b9c0-60754a0b6d47",
+          "error": {}
+        },
+        {
+          "name": "restauranteId",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "primaryKey": false,
+          "code": "",
+          "required": true,
+          "GUID": "2fca2a1d-5490-4eb9-8f63-0c20cd5958fc",
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+          "foreignField": [
+            "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+            "c6786480-1a0f-4b25-a934-fbfeab052944"
+          ],
+          "parentRelationship": "b01e858f-1d9b-49c8-8dd0-375d5511280f"
+        },
+        {
+          "code": "",
+          "name": "nombre",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "540fdb87-ac7c-4431-a9f7-a544bc7cdf1e",
+          "required": true,
+          "sample": "Bandeja paisa",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "name": "items",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "name": "platoId",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "objectId",
+                  "GUID": "e6524b9a-d8cf-4aaf-b617-a6e989ef273e",
+                  "required": true,
+                  "error": {},
+                  "childRelationships": [
+                    "f844604f-f87c-4847-ab1c-cf4553157bc3"
+                  ]
+                },
+                {
+                  "name": "nombre",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "error": {},
+                  "required": true,
+                  "GUID": "70c1620b-460f-409f-8856-d7c09f89e00c"
+                },
+                {
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "ec2d1ba7-bd6d-41e8-9193-893a53a74428",
+                  "name": "descripcion",
+                  "error": {}
+                },
+                {
+                  "name": "categoria",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "bc41acd0-5386-4d3b-8ca8-626857397652",
+                  "error": {},
+                  "required": true
+                },
+                {
+                  "name": "precio",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "5d15bb00-f034-4440-bc4b-8bb47dfc3501",
+                  "mode": "integer32",
+                  "required": true,
+                  "error": {}
+                },
+                {
+                  "name": "disponible",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "boolean",
+                  "GUID": "24edc196-b817-4489-8507-4ed923c51ce9",
+                  "required": true,
+                  "error": {}
+                },
+                {
+                  "name": "atributos",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "array",
+                  "properties": [
+                    {
+                      "hackoladeMeta": {},
+                      "isActivated": true,
+                      "type": "document",
+                      "properties": [
+                        {
+                          "name": "clave",
+                          "hackoladeMeta": {},
+                          "isActivated": true,
+                          "type": "string",
+                          "GUID": "104cf32b-f26f-481d-af05-d60787c832b3",
+                          "comments": "Tamano, nivelPicante, aptoVegano",
+                          "error": {}
+                        },
+                        {
+                          "name": "valor",
+                          "hackoladeMeta": {},
+                          "isActivated": true,
+                          "type": "string",
+                          "GUID": "61e4f771-ce7c-4376-a642-3ddb4fbf8c62",
+                          "comments": "grande, medio, no",
+                          "error": {}
+                        }
+                      ],
+                      "additionalProperties": false,
+                      "error": {},
+                      "GUID": "78752407-e24d-4baf-beaf-11244ea988ad",
+                      "arrayItem": true
+                    }
+                  ],
+                  "additionalItems": true,
+                  "error": {},
+                  "required": true,
+                  "GUID": "1f79cccb-96b4-48e7-ac5d-7ebfd17ce8bf"
+                }
+              ],
+              "additionalProperties": false,
+              "error": {},
+              "GUID": "cecdd28a-bf13-48a4-a3ba-84dba1d9dad1",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "error": {},
+          "primaryKey": false,
+          "code": "",
+          "required": true,
+          "GUID": "4624cb34-7aa5-4a94-8861-7f607e9a9a8d"
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "0849f374-4013-40a4-aaaf-052970f168f3",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "271be86f-fe9b-4f74-bbbd-38c347cefbe3",
+      "bucketId": "27474f67-d2cb-4d96-befb-4b8ad9c2946e",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "indexes": [],
+      "error": {}
+    },
+    {
+      "collectionName": "repartidores",
+      "type": "object",
+      "properties": [
+        {
+          "name": "_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "error": {},
+          "primaryKey": true,
+          "code": "",
+          "required": true,
+          "GUID": "c8c2e218-8b5a-4411-8728-2915f33604c9",
+          "childRelationships": [
+            "fd60e43e-af6e-4fcf-bc8c-8d5919ccab31"
+          ]
+        },
+        {
+          "code": "",
+          "name": "nombre",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "9cd420aa-6230-4f91-86c5-8c81a0859aca",
+          "required": true,
+          "sample": "Carlos",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "name": "apellido",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "72298425-c7d1-45f6-af5c-d468388436c7",
+          "required": true,
+          "error": {}
+        },
+        {
+          "code": "",
+          "name": "telefono",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "7cbd5b23-444c-48ff-8305-77e6fa7af8ba",
+          "required": true,
+          "sample": "3109876543",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "tipoVehiculo",
+          "isActivated": true,
+          "type": "string",
+          "GUID": "0037a4ab-07dc-4a17-a17c-817bb5396bb8",
+          "primaryKey": false,
+          "required": true,
+          "error": {}
+        },
+        {
+          "code": "",
+          "name": "placa",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "df8e958c-fb9a-4efb-b71b-8546dd669622",
+          "required": true,
+          "sample": "ABC123",
+          "hackoladeMeta": {},
+          "error": {}
+        },
+        {
+          "code": "",
+          "name": "estado",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "a2601493-17d9-43a2-a5d4-fc242af6ab2d",
+          "required": true,
+          "sample": "disponible",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "184e6fe9-de63-40a7-aed8-2b1adae20989",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "a3403648-ae1a-4138-970a-6450b87b2421",
+      "bucketId": "27474f67-d2cb-4d96-befb-4b8ad9c2946e",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      }
+    },
+    {
+      "collectionName": "resenas",
+      "type": "object",
+      "properties": [
+        {
+          "name": "_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "error": {},
+          "primaryKey": true,
+          "code": "",
+          "required": true,
+          "GUID": "04df5434-e0e6-475a-924b-4e5b3cace68e"
+        },
+        {
+          "name": "restauranteId",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "primaryKey": false,
+          "code": "",
+          "required": true,
+          "GUID": "8e9f3f2d-fc0c-4404-8d03-4506ae00082f",
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+          "foreignField": [
+            "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+            "c6786480-1a0f-4b25-a934-fbfeab052944"
+          ],
+          "parentRelationship": "d26e1857-bb58-4c58-a840-6c40c11e4868"
+        },
+        {
+          "name": "clienteId",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "error": {},
+          "primaryKey": false,
+          "code": "",
+          "required": true,
+          "GUID": "e0dbfd8f-0092-4c83-a55b-689300ac7194",
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "748375f3-175f-472c-a77a-034160c28ac7",
+          "foreignField": [
+            "748375f3-175f-472c-a77a-034160c28ac7",
+            "cc76080b-d69c-412f-b940-f6d5e8d86344"
+          ],
+          "parentRelationship": "073db11e-d337-4418-b0b7-f5f63059cc5d"
+        },
+        {
+          "name": "pedidoId",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "primaryKey": false,
+          "code": "",
+          "required": true,
+          "GUID": "ace1732f-4c33-43d3-8c8c-70ad46e8e690",
+          "relationshipType": "Foreign Key",
+          "foreignCollection": "01bbb893-6d38-467e-939c-c562bb5cbd74",
+          "foreignField": [
+            "01bbb893-6d38-467e-939c-c562bb5cbd74",
+            "8d766e3e-b5c3-48cc-b3d2-d1514d46bbef"
+          ],
+          "parentRelationship": "6176c1dc-baa6-4215-a5e2-634754bcf127"
+        },
+        {
+          "name": "nombre",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "1703846c-fb36-4ff8-91b3-4aa1606be2f6",
+          "error": {},
+          "required": true
+        },
+        {
+          "name": "apellido",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "6542e6ba-83ad-4722-b762-c9cf0ffcc3fb",
+          "error": {},
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "puntaje",
+          "isActivated": true,
+          "type": "numeric",
+          "primaryKey": false,
+          "GUID": "2ffa4055-8241-4724-b123-1d9dd493a4ae",
+          "required": true,
+          "mode": "integer32",
+          "sample": 5,
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "comentario",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "fd1168ac-a77c-438d-8acc-b570e55272af",
+          "required": true,
+          "sample": "Todo llegó caliente y muy rico.",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "fecha",
+          "isActivated": true,
+          "type": "date",
+          "primaryKey": false,
+          "GUID": "1e844b10-86d0-45fa-ab1d-d22b04a2aab5",
+          "required": true,
+          "sample": "ISODate(\"2026-11-05T21:10:00-05:00\")",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "ba8e4a12-8c4f-498f-bc87-0ccc2035c61e",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "d43af3aa-9a7b-4a3f-91b9-8f21b56133f0",
+      "bucketId": "27474f67-d2cb-4d96-befb-4b8ad9c2946e",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "indexes": [
+        {
+          "GUID": "84481cc3-18d5-49a9-8b80-0305b39bb457",
+          "name": "idx_restaurante_fecha",
+          "isActivated": true,
+          "key": [
+            {
+              "keyId": "8e9f3f2d-fc0c-4404-8d03-4506ae00082f",
+              "type": "ascending"
+            },
+            {
+              "keyId": "1e844b10-86d0-45fa-ab1d-d22b04a2aab5",
+              "type": "descending"
+            }
+          ],
+          "unique": false,
+          "dropDups": false,
+          "sparse": false,
+          "expireAfterSeconds": "",
+          "background": false,
+          "weights": "",
+          "min": -180,
+          "max": 180,
+          "bits": 26,
+          "language_override": "language",
+          "storageEngineName": "WiredTiger",
+          "collation": {}
+        }
+      ],
+      "error": {}
+    },
+    {
+      "collectionName": "restaurantes",
+      "type": "object",
+      "properties": [
+        {
+          "name": "_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "objectId",
+          "primaryKey": true,
+          "code": "",
+          "required": true,
+          "GUID": "c6786480-1a0f-4b25-a934-fbfeab052944",
+          "error": {},
+          "childRelationships": [
+            "b01e858f-1d9b-49c8-8dd0-375d5511280f",
+            "46935fae-6797-45d3-be6a-ec5bdd6410ec",
+            "d26e1857-bb58-4c58-a840-6c40c11e4868"
+          ]
+        },
+        {
+          "code": "",
+          "name": "nombre",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "8bf00a6e-aead-44d5-b991-503c927aa37a",
+          "required": true,
+          "sample": "Sabor Cartagenero",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "tipoCocina",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "8b8f1d09-cdf8-4885-8506-86a836865886",
+          "required": true,
+          "sample": "Colombiana",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "hackoladeMeta": {}
+        },
+        {
+          "code": "",
+          "name": "ciudad",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "93309628-1ccd-4d08-81a7-a1b56ba945c5",
+          "required": true,
+          "sample": "Bogotá",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "name": "barrio",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "33873317-803d-4739-8bb1-a0d9863ccfa2",
+          "error": {}
+        },
+        {
+          "code": "",
+          "name": "direccion",
+          "isActivated": true,
+          "type": "string",
+          "primaryKey": false,
+          "GUID": "993ba5ad-7ae6-42be-bf2b-cc3cebfe71a6",
+          "required": true,
+          "sample": "Calle 85 # 15-20",
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "name": "calificacion",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "name": "promedio",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "GUID": "3772a416-90fd-4980-8b5d-ac52e78d47fb",
+              "mode": "double",
+              "error": {}
+            },
+            {
+              "name": "totalResenas",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "GUID": "9162d268-404d-49b9-92a5-97efaa152cd3",
+              "mode": "integer32",
+              "error": {}
+            },
+            {
+              "name": "suma",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "GUID": "f13b785a-85d8-450c-8704-68e8d503bfc2",
+              "mode": "integer32",
+              "error": {}
+            }
+          ],
+          "additionalProperties": false,
+          "error": {},
+          "primaryKey": false,
+          "code": "",
+          "required": true,
+          "GUID": "03516b14-26fc-473e-8d4c-5ad14328553c"
+        },
+        {
+          "name": "resenasRecientes",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "name": "resenaId",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "objectId",
+                  "error": {},
+                  "GUID": "9f0644af-9bf0-4c35-b39c-9d81af401668"
+                },
+                {
+                  "name": "nombre",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "62697c67-861f-40b9-8c33-0489f089b275",
+                  "error": {}
+                },
+                {
+                  "name": "apellido",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "01ed9d49-4e27-4ff6-8c57-fc8b2af505bf",
+                  "error": {}
+                },
+                {
+                  "name": "puntaje",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "GUID": "9c865a50-a24b-4bc5-a47e-4416a3add6fe",
+                  "mode": "integer32",
+                  "error": {}
+                },
+                {
+                  "name": "comentario",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "212ae126-fc31-40b3-a479-e04eebc6f5a6",
+                  "error": {}
+                },
+                {
+                  "name": "fecha",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "date",
+                  "primaryKey": false,
+                  "error": {},
+                  "GUID": "8f68dc78-f475-4b26-acf7-9a03d3139fdf"
+                }
+              ],
+              "additionalProperties": false,
+              "error": {},
+              "GUID": "7ec5bb32-a0e5-404e-a64f-48671cf104ac",
+              "arrayItem": true
+            }
+          ],
+          "additionalItems": true,
+          "primaryKey": false,
+          "code": "",
+          "required": true,
+          "GUID": "f57dcc4e-8567-4510-935d-26932f790cae",
+          "maxItems": 10,
+          "error": {}
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "dba5f99c-49e1-4b3d-9c99-f1c26d6b4305",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Off",
+      "validationAction": "Warn",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+      "bucketId": "27474f67-d2cb-4d96-befb-4b8ad9c2946e",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "indexes": [
+        {
+          "GUID": "43a64d45-7180-45b2-b3d9-31e8774bda30",
+          "name": "idx_ciudad_calificacion",
+          "isActivated": true,
+          "key": [
+            {
+              "keyId": "93309628-1ccd-4d08-81a7-a1b56ba945c5",
+              "type": "ascending"
+            },
+            {
+              "keyId": "3772a416-90fd-4980-8b5d-ac52e78d47fb",
+              "type": "descending"
+            }
+          ],
+          "unique": false,
+          "dropDups": false,
+          "sparse": false,
+          "expireAfterSeconds": "",
+          "background": false,
+          "weights": "",
+          "min": -180,
+          "max": 180,
+          "bits": 26,
+          "language_override": "language",
+          "storageEngineName": "WiredTiger",
+          "collation": {}
+        }
+      ],
+      "error": {}
+    }
+  ],
+  "buckets": [
+    {
+      "name": "plataforma_domicilios",
+      "type": "bucket",
+      "collectionIds": [
+        "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+        "271be86f-fe9b-4f74-bbbd-38c347cefbe3",
+        "748375f3-175f-472c-a77a-034160c28ac7",
+        "a3403648-ae1a-4138-970a-6450b87b2421",
+        "01bbb893-6d38-467e-939c-c562bb5cbd74",
+        "d43af3aa-9a7b-4a3f-91b9-8f21b56133f0"
+      ],
+      "backgroundColor": {
+        "r": 189,
+        "g": 189,
+        "b": 189,
+        "a": 1
+      },
+      "show": true,
+      "isActivated": true,
+      "GUID": "27474f67-d2cb-4d96-befb-4b8ad9c2946e",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      }
+    }
+  ],
+  "views": [],
+  "relationships": [
+    {
+      "name": "restaurante_tiene_menus",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+          "c6786480-1a0f-4b25-a934-fbfeab052944"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "271be86f-fe9b-4f74-bbbd-38c347cefbe3",
+          "2fca2a1d-5490-4eb9-8f63-0c20cd5958fc"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "1..n",
+      "GUID": "b01e858f-1d9b-49c8-8dd0-375d5511280f",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "childCollection": "271be86f-fe9b-4f74-bbbd-38c347cefbe3",
+      "parentCollection": "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+      "hackoladeStyles": {
+        "GUID": "f6aaaea3-1081-4591-8467-4a46376b97d5",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#d32f2f",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 4882.315151515152,
+            "y": 1578.1940220399347
+          },
+          {
+            "x": 4882.315151515152,
+            "y": 1639.6333406563976
+          },
+          {
+            "x": 4856.639393939387,
+            "y": 1639.6333406563976
+          },
+          {
+            "x": 4856.639393939387,
+            "y": 1701.0726592728606
+          }
+        ],
+        "sides": [
+          "bottom",
+          "top"
+        ]
+      }
+    },
+    {
+      "name": "cliente_hace_pedidos",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "748375f3-175f-472c-a77a-034160c28ac7",
+          "cc76080b-d69c-412f-b940-f6d5e8d86344"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "01bbb893-6d38-467e-939c-c562bb5cbd74",
+          "7c519d7c-bbc3-4abf-8f1a-f86eef2aa003"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "1..n",
+      "GUID": "2446b9ae-26c4-4336-85c7-0f64d6a1bc81",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "childCollection": "01bbb893-6d38-467e-939c-c562bb5cbd74",
+      "parentCollection": "748375f3-175f-472c-a77a-034160c28ac7",
+      "hackoladeStyles": {
+        "GUID": "346984bb-db41-4688-96aa-fd1696899ce6",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#4a148c",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 5419.269696969697,
+            "y": 2098.39999904633
+          },
+          {
+            "x": 5485.786363636364,
+            "y": 2098.39999904633
+          },
+          {
+            "x": 5485.786363636364,
+            "y": 1499.833333333335
+          },
+          {
+            "x": 5552.303030303031,
+            "y": 1499.833333333335
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    },
+    {
+      "name": "restaurante_recibe_pedidos",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+          "c6786480-1a0f-4b25-a934-fbfeab052944"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "01bbb893-6d38-467e-939c-c562bb5cbd74",
+          "be040efe-2d7c-4242-87de-71d5fbed753a"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "n",
+      "GUID": "46935fae-6797-45d3-be6a-ec5bdd6410ec",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+      "childCollection": "01bbb893-6d38-467e-939c-c562bb5cbd74",
+      "hackoladeStyles": {
+        "GUID": "c327a1fb-4ae5-4e99-a16d-8fb5d112c8d7",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#e65100",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 5082.669696969697,
+            "y": 2098.39999904633
+          },
+          {
+            "x": 5045.654545454542,
+            "y": 2098.39999904633
+          },
+          {
+            "x": 5045.654545454542,
+            "y": 1879.5726592728606
+          },
+          {
+            "x": 5008.639393939387,
+            "y": 1879.5726592728606
+          }
+        ],
+        "sides": [
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "name": "repartidor_entrega_pedidos",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "a3403648-ae1a-4138-970a-6450b87b2421",
+          "c8c2e218-8b5a-4411-8728-2915f33604c9"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "01bbb893-6d38-467e-939c-c562bb5cbd74",
+          "a36cff48-edc5-406d-aa5a-d8dbbd578b46"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "n",
+      "GUID": "fd60e43e-af6e-4fcf-bc8c-8d5919ccab31",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "a3403648-ae1a-4138-970a-6450b87b2421",
+      "childCollection": "01bbb893-6d38-467e-939c-c562bb5cbd74",
+      "hackoladeStyles": {
+        "GUID": "c456b413-0226-47eb-9ce1-9da9753c5a93",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#1565c0",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 5082.669696969697,
+            "y": 2234.733332379663
+          },
+          {
+            "x": 5036.504545454546,
+            "y": 2234.733332379663
+          },
+          {
+            "x": 5036.504545454546,
+            "y": 2438.7363626826896
+          },
+          {
+            "x": 4990.339393939395,
+            "y": 2438.7363626826896
+          }
+        ],
+        "sides": [
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "name": "restaurante_tiene_resenas",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+          "c6786480-1a0f-4b25-a934-fbfeab052944"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "d43af3aa-9a7b-4a3f-91b9-8f21b56133f0",
+          "8e9f3f2d-fc0c-4404-8d03-4506ae00082f"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "d26e1857-bb58-4c58-a840-6c40c11e4868",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+      "childCollection": "d43af3aa-9a7b-4a3f-91b9-8f21b56133f0",
+      "hackoladeStyles": {
+        "GUID": "516f8eda-8414-4b3b-bd03-04d224015acb",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#e3be00",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 5594.454545454537,
+            "y": 1814.1637286272926
+          },
+          {
+            "x": 5301.546969696962,
+            "y": 1814.1637286272926
+          },
+          {
+            "x": 5301.546969696962,
+            "y": 1820.0726592728606
+          },
+          {
+            "x": 5008.639393939387,
+            "y": 1820.0726592728606
+          }
+        ],
+        "sides": [
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "name": "cliente_escribe_resenas",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "748375f3-175f-472c-a77a-034160c28ac7",
+          "cc76080b-d69c-412f-b940-f6d5e8d86344"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "d43af3aa-9a7b-4a3f-91b9-8f21b56133f0",
+          "e0dbfd8f-0092-4c83-a55b-689300ac7194"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "n",
+      "GUID": "073db11e-d337-4418-b0b7-f5f63059cc5d",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "748375f3-175f-472c-a77a-034160c28ac7",
+      "childCollection": "d43af3aa-9a7b-4a3f-91b9-8f21b56133f0",
+      "hackoladeStyles": {
+        "GUID": "f152301c-6a34-46fd-8e27-caabe4f58151",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#2e7d32",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 5726.454545454537,
+            "y": 1761.1637286272926
+          },
+          {
+            "x": 5726.454545454537,
+            "y": 1692.7485309803137
+          },
+          {
+            "x": 5674.303030303031,
+            "y": 1692.7485309803137
+          },
+          {
+            "x": 5674.303030303031,
+            "y": 1624.333333333335
+          }
+        ],
+        "sides": [
+          "top",
+          "bottom"
+        ]
+      }
+    },
+    {
+      "name": "pedido_tiene_resena",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "01bbb893-6d38-467e-939c-c562bb5cbd74",
+          "8d766e3e-b5c3-48cc-b3d2-d1514d46bbef"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "d43af3aa-9a7b-4a3f-91b9-8f21b56133f0",
+          "ace1732f-4c33-43d3-8c8c-70ad46e8e690"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..1",
+      "GUID": "6176c1dc-baa6-4215-a5e2-634754bcf127",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "01bbb893-6d38-467e-939c-c562bb5cbd74",
+      "childCollection": "d43af3aa-9a7b-4a3f-91b9-8f21b56133f0",
+      "hackoladeStyles": {
+        "GUID": "5df0e613-a881-4079-a319-c1dc7e3a02c2",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#616161",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 5594.454545454537,
+            "y": 1840.6637286272926
+          },
+          {
+            "x": 5506.862121212117,
+            "y": 1840.6637286272926
+          },
+          {
+            "x": 5506.862121212117,
+            "y": 2234.733332379663
+          },
+          {
+            "x": 5419.269696969697,
+            "y": 2234.733332379663
+          }
+        ],
+        "sides": [
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "name": "plato_en_pedidos",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "271be86f-fe9b-4f74-bbbd-38c347cefbe3",
+          "4624cb34-7aa5-4a94-8861-7f607e9a9a8d",
+          "cecdd28a-bf13-48a4-a3ba-84dba1d9dad1",
+          "e6524b9a-d8cf-4aaf-b617-a6e989ef273e"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "01bbb893-6d38-467e-939c-c562bb5cbd74",
+          "d5f7342a-709d-4d6c-bb27-41dc923390c6",
+          "4d380a2e-8ad7-4791-8c06-1c0aa606fcd2",
+          "6d2d0197-6028-4f7c-8c86-d428427082ef"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "0..n",
+      "GUID": "f844604f-f87c-4847-ab1c-cf4553157bc3",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "parentCollection": "271be86f-fe9b-4f74-bbbd-38c347cefbe3",
+      "childCollection": "01bbb893-6d38-467e-939c-c562bb5cbd74",
+      "hackoladeStyles": {
+        "GUID": "42c4d9ab-e33d-48be-ba7c-9865105b0c8b",
+        "autoPositioning": false,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#9c27b0",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 5109.34883564621,
+            "y": 1962.0666657129964
+          },
+          {
+            "x": 5109.34883564621,
+            "y": 1427.6940220399347
+          },
+          {
+            "x": 5014.315151515152,
+            "y": 1427.6940220399347
+          }
+        ],
+        "sides": [
+          "top",
+          "right"
+        ]
+      }
+    }
+  ],
+  "users": [],
+  "diagramViews": [],
+  "idToNameHashTable": {
+    "cc76080b-d69c-412f-b940-f6d5e8d86344": "_id",
+    "99c78210-c25f-41b2-9eab-59fa5c900256": "nombre",
+    "e405e5d5-74aa-4c32-8c7a-9d6a898ad483": "correo",
+    "8669c954-8e56-4654-899c-e25027d09280": "telefono",
+    "30c59ca3-12d5-4d23-b656-057a5306cb66": "fechaRegistro",
+    "748375f3-175f-472c-a77a-034160c28ac7": "clientes",
+    "8d766e3e-b5c3-48cc-b3d2-d1514d46bbef": "_id",
+    "e2f7d948-c561-4325-bce9-f92863637f9d": "fecha",
+    "b8913ef1-2e42-4276-a90c-78726b7ae0c1": "estado",
+    "7c519d7c-bbc3-4abf-8f1a-f86eef2aa003": "clienteId",
+    "be040efe-2d7c-4242-87de-71d5fbed753a": "restauranteId",
+    "a36cff48-edc5-406d-aa5a-d8dbbd578b46": "repartidorId",
+    "6030ecee-0875-4e4d-9747-2c95d9ddbcd3": "direccionEntrega",
+    "d5f7342a-709d-4d6c-bb27-41dc923390c6": "items",
+    "1eae231e-6220-455c-9558-fd1bb92860b8": "total",
+    "9d73946e-1808-483b-9599-a6108b49c0da": "metodoPago",
+    "01bbb893-6d38-467e-939c-c562bb5cbd74": "pedidos",
+    "cabc0a25-0428-44b1-b9c0-60754a0b6d47": "_id",
+    "2fca2a1d-5490-4eb9-8f63-0c20cd5958fc": "restauranteId",
+    "540fdb87-ac7c-4431-a9f7-a544bc7cdf1e": "nombre",
+    "4624cb34-7aa5-4a94-8861-7f607e9a9a8d": "items",
+    "271be86f-fe9b-4f74-bbbd-38c347cefbe3": "menus",
+    "c8c2e218-8b5a-4411-8728-2915f33604c9": "_id",
+    "9cd420aa-6230-4f91-86c5-8c81a0859aca": "nombre",
+    "7cbd5b23-444c-48ff-8305-77e6fa7af8ba": "telefono",
+    "0037a4ab-07dc-4a17-a17c-817bb5396bb8": "tipoVehiculo",
+    "a2601493-17d9-43a2-a5d4-fc242af6ab2d": "estado",
+    "a3403648-ae1a-4138-970a-6450b87b2421": "repartidores",
+    "04df5434-e0e6-475a-924b-4e5b3cace68e": "_id",
+    "8e9f3f2d-fc0c-4404-8d03-4506ae00082f": "restauranteId",
+    "e0dbfd8f-0092-4c83-a55b-689300ac7194": "clienteId",
+    "ace1732f-4c33-43d3-8c8c-70ad46e8e690": "pedidoId",
+    "2ffa4055-8241-4724-b123-1d9dd493a4ae": "puntaje",
+    "fd1168ac-a77c-438d-8acc-b570e55272af": "comentario",
+    "1e844b10-86d0-45fa-ab1d-d22b04a2aab5": "fecha",
+    "d43af3aa-9a7b-4a3f-91b9-8f21b56133f0": "resenas",
+    "c6786480-1a0f-4b25-a934-fbfeab052944": "_id",
+    "8bf00a6e-aead-44d5-b991-503c927aa37a": "nombre",
+    "93309628-1ccd-4d08-81a7-a1b56ba945c5": "ciudad",
+    "993ba5ad-7ae6-42be-bf2b-cc3cebfe71a6": "direccion",
+    "f57dcc4e-8567-4510-935d-26932f790cae": "resenasRecientes",
+    "527245dc-dec2-4422-9b11-d9e01e2b0fa1": "restaurantes",
+    "27474f67-d2cb-4d96-befb-4b8ad9c2946e": "plataforma_domicilios",
+    "8b8f1d09-cdf8-4885-8506-86a836865886": "tipoCocina",
+    "33873317-803d-4739-8bb1-a0d9863ccfa2": "barrio",
+    "03516b14-26fc-473e-8d4c-5ad14328553c": "calificacion",
+    "3772a416-90fd-4980-8b5d-ac52e78d47fb": "promedio",
+    "9162d268-404d-49b9-92a5-97efaa152cd3": "totalResenas",
+    "9f0644af-9bf0-4c35-b39c-9d81af401668": "resenaId",
+    "62697c67-861f-40b9-8c33-0489f089b275": "nombre",
+    "01ed9d49-4e27-4ff6-8c57-fc8b2af505bf": "apellido",
+    "9c865a50-a24b-4bc5-a47e-4416a3add6fe": "puntaje",
+    "212ae126-fc31-40b3-a479-e04eebc6f5a6": "comentario",
+    "8f68dc78-f475-4b26-acf7-9a03d3139fdf": "fecha",
+    "f13b785a-85d8-450c-8704-68e8d503bfc2": "suma",
+    "e6524b9a-d8cf-4aaf-b617-a6e989ef273e": "platoId",
+    "70c1620b-460f-409f-8856-d7c09f89e00c": "nombre",
+    "ec2d1ba7-bd6d-41e8-9193-893a53a74428": "descripcion",
+    "5d15bb00-f034-4440-bc4b-8bb47dfc3501": "precio",
+    "24edc196-b817-4489-8507-4ed923c51ce9": "disponible",
+    "1f79cccb-96b4-48e7-ac5d-7ebfd17ce8bf": "atributos",
+    "a80b6917-d1a3-446c-928b-2bea7aeb2804": "clave",
+    "e80fff3f-99dd-4301-9fba-214888b0a02c": "valor",
+    "104cf32b-f26f-481d-af05-d60787c832b3": "clave",
+    "61e4f771-ce7c-4376-a642-3ddb4fbf8c62": "valor",
+    "f98f6b0c-d766-4fe8-9f3a-4a67ac617e01": "apellido",
+    "9ff804bd-a36a-4d99-88d1-e6ab027c38a3": "direcciones",
+    "8cc92096-14cf-4977-be0d-bcbba5df669b": "barrio",
+    "b27ffc94-d407-4958-92a1-e6eeb1f5fb03": "direccion",
+    "3c138702-d712-4aa3-9adc-031161078ce9": "ciudad",
+    "c64e7504-9b7e-43f9-9a16-7e30b112bca5": "principal",
+    "72298425-c7d1-45f6-af5c-d468388436c7": "apellido",
+    "df8e958c-fb9a-4efb-b71b-8546dd669622": "placa",
+    "e05d0b4c-92d9-4fbe-b7c7-660a39ea2142": "costoDomicilio",
+    "36cbbcf9-6e7c-4a66-af64-b6e6595e489a": "barrio",
+    "e6840e4e-deb1-42e9-8169-67b46d68e569": "direccion",
+    "6fc6ef4b-1091-42d6-b22e-6f0188210f06": "ciudad",
+    "6d2d0197-6028-4f7c-8c86-d428427082ef": "platoId",
+    "57b418f4-f9ff-403c-a8b5-d191e3e57657": "nombre",
+    "f7b02379-d8e4-488e-b183-1df0f91ce9de": "precio",
+    "7af67e23-8799-459b-bf0e-8b48e915408d": "cantidad",
+    "8a44a9d4-eba8-42fe-99bb-40878c7e9983": "subtotal",
+    "b01e858f-1d9b-49c8-8dd0-375d5511280f": "restaurante_tiene_menus",
+    "2446b9ae-26c4-4336-85c7-0f64d6a1bc81": "cliente_hace_pedidos",
+    "46935fae-6797-45d3-be6a-ec5bdd6410ec": "restaurante_recibe_pedidos",
+    "fd60e43e-af6e-4fcf-bc8c-8d5919ccab31": "repartidor_entrega_pedidos",
+    "d26e1857-bb58-4c58-a840-6c40c11e4868": "restaurante_tiene_resenas",
+    "073db11e-d337-4418-b0b7-f5f63059cc5d": "cliente_escribe_resenas",
+    "6176c1dc-baa6-4215-a5e2-634754bcf127": "pedido_tiene_resena",
+    "f844604f-f87c-4847-ab1c-cf4553157bc3": "plato_en_pedidos",
+    "bc41acd0-5386-4d3b-8ca8-626857397652": "categoria",
+    "1703846c-fb36-4ff8-91b3-4aa1606be2f6": "nombre",
+    "6542e6ba-83ad-4722-b762-c9cf0ffcc3fb": "apellido",
+    "43598f69-92eb-406e-b538-fc6107b5cbdd": "restauranteNombre",
+    "b1396955-fea0-4c44-ad68-7bd655972f2a": "alias"
+  },
+  "definitions": {
+    "type": "definitions",
+    "properties": [],
+    "GUID": "e0034280-ae26-4ebb-9b99-1001f08694d0"
+  },
+  "polyglotDefinitions": {
+    "type": "polyglotDefinitions",
+    "properties": [],
+    "GUID": "346ddbff-c8b6-402a-acd6-7a13de176cf7"
+  },
+  "externalDefinitions": {
+    "type": "externalDefinitions",
+    "properties": [],
+    "GUID": "4be1c403-13ab-450d-9353-05a111950231"
+  },
+  "sources": [],
+  "decorativeSymbols": [],
+  "businessGlossaries": [],
+  "businessGlossaryTerms": [],
+  "dbVersion": "v8.x",
+  "dbVendor": "MongoDB",
+  "appTarget": "MONGODB",
+  "creationTS": "2026-11-10T21:05:27.657Z",
+  "GUID": "efdcae18-26d1-41fb-a78a-56f0c28e4e00",
+  "isLineageEnabled": false,
+  "lastModifTS": "2026-11-11T02:33:17.840Z",
+  "persistenceSchemaVersion": "8",
+  "isCreatedByPlugin": true,
+  "pluginInformation": {
+    "pluginEngineVersion": "1.0.0"
+  },
+  "applicationInformation": {
+    "version": "8.13.7"
+  },
+  "hackoladeMeta": {
+    "validationErrors": {}
+  },
+  "settings": {
+    "centralPane": {
+      "dbLevel": {
+        "erd": [
+          {
+            "GUID": "748375f3-175f-472c-a77a-034160c28ac7",
+            "x": 5552.303030303031,
+            "y": 1375.333333333335,
+            "width": 244,
+            "height": 249,
+            "color": {}
+          },
+          {
+            "GUID": "01bbb893-6d38-467e-939c-c562bb5cbd74",
+            "x": 5082.669696969697,
+            "y": 1962.0666657129964,
+            "width": 336.6000000000002,
+            "height": 409.00000000000006,
+            "color": {}
+          },
+          {
+            "GUID": "271be86f-fe9b-4f74-bbbd-38c347cefbe3",
+            "x": 4750.315151515152,
+            "y": 1293.1940220399347,
+            "width": 264,
+            "height": 285,
+            "color": {}
+          },
+          {
+            "GUID": "a3403648-ae1a-4138-970a-6450b87b2421",
+            "x": 4775.339393939395,
+            "y": 2359.2363626826896,
+            "width": 215,
+            "height": 159,
+            "color": {}
+          },
+          {
+            "GUID": "d43af3aa-9a7b-4a3f-91b9-8f21b56133f0",
+            "x": 5594.454545454537,
+            "y": 1761.1637286272926,
+            "width": 264,
+            "height": 159,
+            "color": {}
+          },
+          {
+            "GUID": "527245dc-dec2-4422-9b11-d9e01e2b0fa1",
+            "x": 4704.639393939387,
+            "y": 1701.0726592728606,
+            "width": 304,
+            "height": 357,
+            "color": {}
+          }
+        ],
+        "erdDefinitions": {
+          "erd": [],
+          "rootPath": [],
+          "entities": [],
+          "decorativeSymbols": []
+        },
+        "buckets": [
+          {
+            "x": 4640.639393939387,
+            "y": 1229.1940220399347,
+            "GUID": "27474f67-d2cb-4d96-befb-4b8ad9c2946e"
+          }
+        ],
+        "collapsedNodes": [],
+        "activeRelationship": "",
+        "activeRelationshipFields": {
+          "childField": [],
+          "parentField": []
+        },
+        "selectedCollections": [],
+        "displayColorPicker": false,
+        "graphView": {
+          "erd": [],
+          "buckets": [],
+          "decorativeSymbols": [],
+          "forceLayout": true,
+          "defaultLinkLength": 300,
+          "options": []
+        },
+        "diagramViews": [],
+        "decorativeSymbols": [],
+        "nestedCollectionsLayout": "horizontal",
+        "options": [
+          {
+            "autoWidth": false,
+            "autoHeight": false,
+            "GUID": "01bbb893-6d38-467e-939c-c562bb5cbd74"
+          }
+        ],
+        "relationshipUpdateDisabled": false
+      },
+      "collectionLevel": {},
+      "changed": false
+    },
+    "dtDiagram": {
+      "collapsedNodes": [],
+      "shouldDistributeCollections": false
+    }
+  }
+}

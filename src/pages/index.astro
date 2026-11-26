@@ -3,44 +3,41 @@ import { getCollection } from 'astro:content';
 import Button from '../components/Button.astro';
 import Hero from '../components/Hero.astro';
 import PostPreview from '../components/PostPreview.astro';
-import ProjectPreview from '../components/ProjectPreview.astro';
 import siteConfig from '../data/site-config';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { sortItemsByDateDesc } from '../utils/data-utils';
+import { toEmbedUrl } from '../utils/evidencias-utils';
 
-const posts = (await getCollection('evidencias')).sort(sortItemsByDateDesc);
-const featuredPosts = posts.filter(({ data }) => data.isFeatured);
+const categories = (await getCollection('evidencias'))
+    .filter((entry) => entry.data.isCategory)
+    .sort((a, b) => (a.data.order ?? 999) - (b.data.order ?? 999));
 
-const projects = (await getCollection('projects')).sort(sortItemsByDateDesc);
-const featuredProjects = projects.filter(({ data }) => data.isFeatured);
+const videoUrl = siteConfig.videoUrl ? toEmbedUrl(siteConfig.videoUrl) : '';
 ---
 
 <BaseLayout description={siteConfig.description}>
     <Hero {...siteConfig.hero} />
     {
-        featuredProjects?.length > 0 && (
+        videoUrl && (
             <div class="mb-16 sm:mb-24">
-                <h2 class="mb-12 font-serif text-xl italic sm:mb-16 sm:text-2xl">Projects</h2>
-                {featuredProjects.map((project) => (
-                    <ProjectPreview project={project} class="mb-10 sm:mb-12" headingLevel="h3" />
-                ))}
-                <div class="mt-12 sm:mt-16">
-                    <Button href="/projects">View All Projects</Button>
+                <h2 class="mb-8 font-serif text-xl italic sm:mb-10 sm:text-2xl">Video de presentación</h2>
+                <div class="aspect-video w-full overflow-hidden">
+                    <iframe
+                        class="h-full w-full"
+                        src={videoUrl}
+                        title="Video de presentación"
+                        loading="lazy"
+                        allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture; fullscreen"
+                        allowfullscreen
+                    />
                 </div>
             </div>
         )
     }
-    {
-        featuredPosts?.length > 0 && (
-            <div class="mb-16 sm:mb-24">
-                <h2 class="mb-12 font-serif text-xl italic sm:mb-16 sm:text-2xl">Writing</h2>
-                {featuredPosts.map((post) => (
-                    <PostPreview post={post} class="mb-10 sm:mb-12" headingLevel="h3" />
-                ))}
-                <div class="mt-12 sm:mt-16">
-                    <Button href="/evidencias">View All Posts</Button>
-                </div>
-            </div>
-        )
-    }
+    <div class="mb-16 sm:mb-24">
+        <h2 class="mb-12 font-serif text-xl italic sm:mb-16 sm:text-2xl">Evidencias</h2>
+        {categories.map((category) => <PostPreview post={category} class="mb-10 sm:mb-12" headingLevel="h3" />)}
+        <div class="mt-12 sm:mt-16">
+            <Button href="/evidencias">Ver todas las evidencias</Button>
+        </div>
+    </div>
 </BaseLayout>
