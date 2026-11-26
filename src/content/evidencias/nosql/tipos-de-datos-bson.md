@@ -1,7 +1,9 @@
 ---
-title: "Tipos de datos en MongoDB (BSON)"
-description: "Tipos BSON más usados, cómo verificarlos con $type y convertirlos en un pipeline, con ejemplos sobre sample_airbnb."
-pubDate: 2026-11-26
+title: Tipos de datos en MongoDB (BSON)
+excerpt: Tipos BSON más usados, cómo verificarlos con $type y convertirlos en un pipeline, con ejemplos sobre sample_airbnb.
+publishDate: '2026-11-26'
+order: 5
+tags: [MongoDB, BSON, tipos de datos]
 ---
 
 ## Contexto
